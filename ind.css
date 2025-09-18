@@ -1,0 +1,57 @@
+#main1{
+  width: 400px;
+  height: 350px;
+  border-radius: 8px;
+  
+  background-color: hsl(220, 23%, 97%);
+}
+
+.y2{
+  font-size: 24px;
+}
+
+
+h1{
+   font-size:30px;
+   font-weight: bold;
+   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.p0{
+    color:rgb(0, 118, 0);
+    font-weight: bold;
+    font-size: 20px;
+}
+.p1{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.b0{
+    background-color: rgb(255, 216, 20);
+    height: 35px;
+    width: 90px;
+    border-radius: 25px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.b0:hover{
+    background-color:blanchedalmond;
+    opacity: 45;
+  }
+
+.b1{
+    background-color: rgb(255, 164, 28);
+    height: 30px;
+    width: 70px;
+    border-radius: 15px;
+    border: none;
+    font-size: 12px;
+    font-weight: bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.b1:hover{
+    background-color:blanchedalmond;
+    opacity: 45;
+}
